@@ -5,7 +5,7 @@
   "dependencies": {
     "@ai-sdk/google": "1.2.3",
     "@ai-sdk/openai": "1.2.5",
-    "aws-sdk": "2.1692.0",
+    "aws-sdk": "2.1693.0",
     "opencontrol": "workspace:*",
     "zod": "4.2.1"
   }
